@@ -16,7 +16,7 @@ Projeto social idealizado por Roberto Timóteo, voltado à inclusão, acessibili
 
 ## Site oficial
 
-https://marcusoregano.github.io/papaiteama-previa/
+https://marcusoregano.github.io/papaiteama/
 
 ## Na mídia
 
